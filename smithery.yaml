@@ -1,0 +1,4 @@
+startCommand:
+  type: http
+  url: https://www.1518.com/api/mcp
+

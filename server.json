@@ -1,0 +1,33 @@
+{
+  "name": "1518-divination",
+  "displayName": "1518 Chinese Metaphysics MCP",
+  "description": "Deterministic, free, no-auth MCP tools for Chinese naming and metaphysics: Chinese name analysis, BaZi / Four Pillars, compatibility, natal astrology, Qi Men Dun Jia, Feng Shui, date selection, Chinese almanac, number numerology, dream lookup, Chinese zodiac, and Western zodiac. Calculation-only and verifiable; paid narrative reports are not exposed through MCP.",
+  "version": "1.44.28",
+  "provider": {
+    "organization": "1518.com",
+    "url": "https://www.1518.com"
+  },
+  "homepage": "https://www.1518.com/mcp",
+  "documentation": "https://www.1518.com/en/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://www.1518.com/api/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": "none",
+  "manifest": "https://www.1518.com/.well-known/mcp.json",
+  "repository": "https://github.com/sinofate/1518-mcp",
+  "tags": [
+    "mcp",
+    "model-context-protocol",
+    "chinese-metaphysics",
+    "bazi",
+    "four-pillars",
+    "chinese-name",
+    "naming",
+    "i-ching",
+    "feng-shui",
+    "divination"
+  ]
+}
+

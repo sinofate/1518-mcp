@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "1518-divination": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://www.1518.com/api/mcp"]
+    }
+  }
+}
+

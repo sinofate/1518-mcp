@@ -1,0 +1,84 @@
+{
+  "name": "1518-divination",
+  "displayName": "1518 Chinese Metaphysics MCP",
+  "description": "Deterministic, free, no-auth MCP tools for Chinese naming and metaphysics: Chinese name analysis (Five-Grid + BaZi), Four Pillars, compatibility, natal astrology, Qi Men Dun Jia, Feng Shui, date selection, Chinese almanac, number numerology, dream lookup, and zodiac. Calculation-only and verifiable; paid narrative reports are NOT exposed via MCP.",
+  "version": "1.44.28",
+  "provider": {
+    "organization": "1518.com",
+    "url": "https://www.1518.com"
+  },
+  "homepage": "https://www.1518.com/mcp",
+  "documentation": "https://www.1518.com/en/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://www.1518.com/api/mcp",
+    "protocolVersion": "2025-03-26"
+  },
+  "authentication": "none",
+  "tools": [
+    {
+      "name": "analyze_name",
+      "summary": "Chinese name analysis: Five-Grid numerology, Three-Talent, BaZi useful elements, zodiac and phonetics scoring."
+    },
+    {
+      "name": "bazi_chart",
+      "summary": "BaZi / Four Pillars chart: solar-term pillars, hidden stems and ten gods, Na Yin, useful elements, luck cycles."
+    },
+    {
+      "name": "hehun_score",
+      "summary": "BaZi compatibility across four dimensions: zodiac affinity, day-stem, spouse palace, element complement."
+    },
+    {
+      "name": "astro_chart",
+      "summary": "Natal astrology chart: VSOP87 precision, ten planets by sign and house, ascendant/MC, aspects."
+    },
+    {
+      "name": "qimen_pan",
+      "summary": "Qi Men Dun Jia chart: hour-based plate, nine palaces, pattern recognition, useful-god by topic."
+    },
+    {
+      "name": "fengshui_zhai",
+      "summary": "Home Feng Shui chart: Eight Mansions plus Flying Stars."
+    },
+    {
+      "name": "zeri_good_days",
+      "summary": "Date selection: auspicious days over the next N days, avoiding zodiac clashes."
+    },
+    {
+      "name": "huangli_day",
+      "summary": "Chinese almanac lookup: daily do/avoid, clashes, deities, auspicious hours (1901-2099)."
+    },
+    {
+      "name": "luban_ruler",
+      "summary": "Lu Ban ruler: measure a length for auspicious/inauspicious fields and the nearest lucky range."
+    },
+    {
+      "name": "numerology_number",
+      "summary": "Phone/plate number Five-Grid numerology: reduced to 1-81 with number name, level and element."
+    },
+    {
+      "name": "dream_lookup",
+      "summary": "Zhougong dream interpretation: match a dream narrative to traditional symbols with reading and advice."
+    },
+    {
+      "name": "shengxiao_by_year",
+      "summary": "Chinese zodiac by Gregorian year: returns six-harmony / three-harmony / clash / harm relations."
+    },
+    {
+      "name": "xingzuo_by_date",
+      "summary": "Western zodiac by birth month/day: sign name, symbol, element and date range."
+    }
+  ],
+  "tags": [
+    "chinese",
+    "metaphysics",
+    "bazi",
+    "naming",
+    "iching",
+    "fengshui",
+    "divination",
+    "deterministic"
+  ],
+  "disclaimer": "Traditional folk-culture reference only; not medical, legal, financial, business-registration, trademark, or official advice. No real user data."
+}
+
