@@ -7,6 +7,8 @@
 - English docs: `https://www.1518.com/en/mcp`
 - OpenAPI: `https://www.1518.com/openapi.json`
 - Main site: `https://www.1518.com`
+- Smithery: `https://smithery.ai/servers/sinofate/1518-divination`
+- mcp.so submission: `https://github.com/chatmcp/mcpso/issues/2985`
 
 The server is designed for AI agents that need reproducible calculation tools rather than paid narrative reports. It exposes calculation-only methods and does not expose private user data or paid detailed readings through MCP.
 
@@ -30,7 +32,19 @@ The server is designed for AI agents that need reproducible calculation tools ra
 
 ## Use With Smithery
 
-Smithery supports URL publishing for hosted MCP servers. Use:
+Smithery listing:
+
+```text
+https://smithery.ai/servers/sinofate/1518-divination
+```
+
+Add it with:
+
+```bash
+npx -y smithery mcp add sinofate/1518-divination
+```
+
+Or use the hosted endpoint directly:
 
 ```text
 https://www.1518.com/api/mcp
@@ -93,4 +107,3 @@ The authoritative live manifest is always:
 ```text
 https://www.1518.com/.well-known/mcp.json
 ```
-

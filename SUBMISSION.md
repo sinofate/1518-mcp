@@ -15,13 +15,19 @@ Requirements matched by 1518:
 - Streamable HTTP transport: yes.
 - Authentication: none.
 
-CLI command once a Smithery API key is available:
+Successful publish command:
 
 ```bash
-SMITHERY_API_KEY=... npx -y smithery mcp publish "https://www.1518.com/api/mcp" -n "@sinofate/1518-divination"
+SMITHERY_API_KEY=... npx -y smithery mcp publish "https://www.1518.com/api/mcp" -n "sinofate/1518-divination"
 ```
 
-Current status: attempted on 2026-07-03; blocked by missing Smithery API key.
+Current status: published on 2026-07-03.
+
+- Server page: `https://smithery.ai/servers/sinofate/1518-divination`
+- Releases page: `https://smithery.ai/servers/sinofate/1518-divination/releases`
+- Release ID: `e9aec5ed-83eb-4ee4-8a95-d81327d942ad`
+- Smithery proxy: `https://server.smithery.ai/sinofate/1518-divination`
+- Verification: `smithery mcp add sinofate/1518-divination` returned `connected`; `smithery tool list 1518-divination` returned 13 tools.
 
 ## mcp.so
 
